@@ -1,4 +1,3 @@
-# Day 3 Responses
 
 ## 1. What is the difference between supervised and unsupervised learning?
 In supervised learning, the machine learning model is trained with data that is already tagged with the correct answer. Supervised learning helps you predict outcomes for unexpected data once it has been trained with the labeled data. 
