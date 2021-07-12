@@ -1,1 +1,4 @@
-### Day 4 Responses
+# Day 4 Responses
+### Real-World Problem: Credit Card Fraud
+
+A real-world problem that could be solved using machine learning is credit card fraud. This problem is important because credit card companies must be able to identify fraudulent transactions so that customers are not wrongly charged for a purchase. Solving this problem would improve customer experience and prevent fraud. Fraud detection for current credit card companies are not as advanced and effective as they should be. [Kaggle Dataset Link](https://www.kaggle.com/shubhamjoshi2130of/abstract-data-set-for-credit-card-fraud-detection) I would approach this problem by building a predictive model for the data and use a platform to visualize the data. I would then use an unsupervised learning technique to allow the computer to classify the data as either fraud or normal.  
