@@ -6,4 +6,5 @@ In Machine Learning, tensors are used to display multi-dimensional data. An exam
 
 2. What did you notice about the computations that you ran in the TensorFlow
 programs (i.e. interactive models) in the tutorial?
+
 I noticed that the data must first be standardized before providing them to the machine learning model.
