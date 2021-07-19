@@ -1,0 +1,2 @@
+### DAY 8 (7/13) - WHAT ARE NEURAL NETWORKS (NN)?
+Today, I learned the different concepts and components about Neural Networks. I explored what Neuron, Weights, Bias, Functions, Sigmoid, Softmax, Input vs Output, etc are considering neural networks. Then, I used what I had learned to construct a NN using a Kaggle Notebook about detecting sarcasm. 
