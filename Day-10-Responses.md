@@ -1,0 +1,6 @@
+### How do you think Machine Learning or AI concepts were utilized in the design of this game?
+Machine Learning and AI concepts were utilized in the design of the game to reflect how a machine learning models can learn and predict for the hiring process of the startup. It made the process much quicker and effective. The model used the player's actions for training data, and the algorithm was trained to reflect a human's thought process. The AI learned about certain trends and created a discriminatory boundary. 
+
+
+### Can you give a real-world example of a biased machine learning model, and share your ideas on how you make this model more fair, inclusive, and equitable? Please reflect on why you selected this specific biased model.
+An example of a real-world biased machine learning is the racism in the US healthcare system. In 2019, researches found that an algorithm used on more than 200 million people to determine which patients needed higher care favored white patients over black patients. This bias is extremely dangerous and can cause certain people to receive less than the treatment they need. To make this model more fair, inclusive, and equitable, I would reduce this bias by ensuring false positive rates are consistent and also enforcing a data governing system.
