@@ -1,0 +1,3 @@
+### DAY 9 (7/14) - INTRO TO CONVOLUTIONAL NEURAL NETWORKS (CNNS)
+
+Today, I spent time learning about different types of neural networks; one of the most popular being convolutional neural networks. I learned about what Confusion Matrices are in machine learning. I also learned about how the training data size can affect a model's predictive power using a Kaggle Tutorial and extending it with MNIST data. 
