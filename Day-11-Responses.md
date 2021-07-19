@@ -1,0 +1,1 @@
+### Convolutional Neural Network VS Fully Connected Neural Network
